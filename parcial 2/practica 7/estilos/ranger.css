@@ -1,0 +1,80 @@
+*{
+	padding: 0;
+	margin: 0;
+	box-sizing:border-box ;
+}
+
+body{
+	background:rosybrown;
+	font-family: "Oswald", sans-serif;
+}
+
+header{
+	white:100%;
+	height: 400px;
+	background: greenyellow;
+	background: url("../img/ranger2.4.jpeg"),blue;
+	background-repeat: no-repeat;
+	background-size:cover ;
+	background-position:center center ;
+}
+
+main{
+	white:100%;
+	padding: 20px;
+	background: white;
+}
+
+main .foto{
+	width: 150px;
+	height: 150px;
+	background: blue;
+	border-radius: 100%;
+	margin-top: -100px;
+	margin-bottom: 30px;
+	border: 3px solid white;
+}
+
+
+/*en este espacio pondremos la foto denro de la caja */
+main .foto img{
+	width: 100%;
+	border-radius: 100%;
+}
+
+main .texto h3{
+	margin: 20px 0;
+
+}
+main .texto p{
+	line-height: 20px;
+}
+
+footer{
+	background:#b6a6ca ;
+	padding: 35px;
+	text-align: center;
+}
+
+footer .rs a{
+	color:#dee2e6;
+	text-decoration: none;
+	font-size: 25px;
+	margin: 10px 15px;
+	display: inline-block;
+}
+footer .rs a:hover{
+	color:white;
+	font-size: 30px;
+	transition: 0.5s;
+}
+
+.contenedor{
+	width: 80%;
+	margin: 0 auto;
+}
+
+h2{
+	color: white;
+}
+

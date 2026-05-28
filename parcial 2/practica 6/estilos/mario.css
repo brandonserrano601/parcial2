@@ -1,0 +1,70 @@
+body{
+	background: url("../img/rochin.webp"),hotpink;
+	font-family: verdana;
+}
+
+div{
+	background: white;
+	width: 70%;
+	margin:20px auto;
+	padding: 20px;
+	border-radius: 20px;
+	border:1px solid black ;
+}
+
+.volver{
+	background: white;
+	width: 70%;
+
+	margin: 20px auto;
+
+	padding: 20px;
+	border-radius: 20px;
+	border: 1px solid ;
+
+	display: flex;
+	justify-content: center;
+}
+
+/*centrar titulos y justificar parrafos en cajaprincipal*/
+
+.cajaprincipal h2{
+	text-align: center;
+}
+
+.cajaprincipal p {
+	text-align: justify;
+}
+
+/*centrar todo el texto de cajafinal*/
+
+.cajafinal  {
+	text-align: center;
+}
+
+
+div:hover{
+	background: black;
+	color: white;
+}
+
+.volver button {
+    padding: 30px 40px;
+    margin: 5px;
+    border: none;
+    border-radius: 8px;
+    background-color: black;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.volver button:hover {
+    background-color: white;
+}
+
+.volver a{
+    text-decoration: none;
+    color: black;
+}
